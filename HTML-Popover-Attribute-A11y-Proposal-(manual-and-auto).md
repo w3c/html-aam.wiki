@@ -1,4 +1,4 @@
-## Popup A11y Proposal (manual and auto)
+## Popover A11y Proposal (manual and auto)
 
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
